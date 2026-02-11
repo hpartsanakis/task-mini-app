@@ -23,14 +23,18 @@ form {
   margin-bottom: 20px;
 }
 
-input {
-  flex: 1;
-  padding: 10px;
+input [type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
 }
 
 button {
   padding: 10px 16px;
   cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
 }
 
 ul {
@@ -40,9 +44,14 @@ ul {
 
 li {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   padding: 10px;
   border-bottom: 1px solid #ddd;
+
+  span {
+    flex: 1;
+  }
 }
 
 .delete-btn {
@@ -52,4 +61,11 @@ li {
   padding: 4px 8px;
   cursor: pointer;
   border-radius: 4px;
+}
+.app {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
 }
